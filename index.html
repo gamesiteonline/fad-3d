@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAD 3D - First-Person Action Demo</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { overflow: hidden; background: #000; font-family: 'Segoe UI', system-ui, sans-serif; }
+      #app { width: 100vw; height: 100vh; }
+      canvas { display: block; }
+      #loading { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #0a0a0a; display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 1000; color: #fff; }
+      #loading .logo { font-size: 3rem; font-weight: 800; letter-spacing: 0.5em; text-transform: uppercase; background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 2rem; }
+      #loading .bar { width: 300px; height: 4px; background: #222; border-radius: 2px; overflow: hidden; }
+      #loading .bar .fill { height: 100%; background: linear-gradient(90deg, #ff6b35, #f7931e); width: 0%; transition: width 0.3s ease; }
+      #loading .text { margin-top: 1rem; font-size: 0.9rem; color: #888; }
+    </style>
+  </head>
+  <body>
+    <div id="loading">
+      <div class="logo">FAD 3D</div>
+      <div class="bar"><div class="fill" id="load-bar"></div></div>
+      <div class="text" id="load-text">Initializing...</div>
+    </div>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
